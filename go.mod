@@ -9,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.32
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/expression v1.10.20
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.2
-	github.com/blackbirdworks/gopherstack v1.10.3
+	github.com/blackbirdworks/gopherstack v1.10.4
 	github.com/google/uuid v1.6.0
 	github.com/testcontainers/testcontainers-go v0.45.0
 )
